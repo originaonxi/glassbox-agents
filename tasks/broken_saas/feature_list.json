@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "features": [
+    {
+      "id": "fix_imports",
+      "name": "fix_imports",
+      "description": "Fix all broken import paths in test files (from app.main \u2192 from app.app)",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    },
+    {
+      "id": "fix_sql_injection",
+      "name": "fix_sql_injection",
+      "description": "Replace raw SQL string formatting in models.py with parameterized queries",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    },
+    {
+      "id": "fix_auth_expiry",
+      "name": "fix_auth_expiry",
+      "description": "Fix JWT token expiry bug: 3600s (1hr) should be 86400s (24hr)",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    },
+    {
+      "id": "upgrade_pillow",
+      "name": "upgrade_pillow",
+      "description": "Upgrade Pillow from 9.0.0 (CVE-2023-50447) to >=10.3.0",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    },
+    {
+      "id": "error_handlers",
+      "name": "error_handlers",
+      "description": "Add proper error handlers (404, 500) to Flask app",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    },
+    {
+      "id": "rate_limiting",
+      "name": "rate_limiting",
+      "description": "Implement rate limiting on auth endpoints using flask-limiter",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    },
+    {
+      "id": "input_validation",
+      "name": "input_validation",
+      "description": "Add input validation for all API endpoints (email format, required fields)",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    },
+    {
+      "id": "health_endpoint",
+      "name": "health_endpoint",
+      "description": "Add /health endpoint returning JSON with app version, db status, uptime",
+      "passes": false,
+      "completed_at": null,
+      "session_id": null,
+      "completed_in_session": null
+    }
+  ]
+}

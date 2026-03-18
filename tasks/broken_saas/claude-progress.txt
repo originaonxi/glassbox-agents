@@ -1,0 +1,3 @@
+# glassbox-agents progress tracker
+# Written by agent at end of each session
+# Read at start of each session (mandatory)

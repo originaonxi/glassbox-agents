@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: glassbox
+      POSTGRES_USER: agent
+      POSTGRES_PASSWORD: agent_secret
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agent -d glassbox"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
